@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/opendatalab-de/geojson-jackson"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/opendatalab-de/geojson-jackson.git"
+    version: "b02f8a3a10c09fe673aaf3530ec640cb8e80bebb"
+    closest_version: "geojson-jackson-1.14"
   }
-  version: "1.14"
   last_upgrade_date { year: 2020 month: 8 day: 5 }
   license_type: NOTICE
 }
